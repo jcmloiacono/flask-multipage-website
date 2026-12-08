@@ -10,7 +10,7 @@ The contact form is a visual demonstration: it does not send messages or store s
 
 ### Run locally
 
-Use Python 3.9 or later and an isolated environment:
+Use Python 3.10 or later and an isolated environment:
 
 ```bash
 python3 -m venv .venv
@@ -35,7 +35,7 @@ Il modulo contatti è una dimostrazione visiva: non invia messaggi e non salva i
 
 ### Esecuzione locale
 
-Usa Python 3.9 o successivo e un ambiente isolato:
+Usa Python 3.10 o successivo e un ambiente isolato:
 
 ```bash
 python3 -m venv .venv
